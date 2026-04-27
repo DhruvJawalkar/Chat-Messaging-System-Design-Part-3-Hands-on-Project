@@ -1,0 +1,24 @@
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (local only)
+rabbitmq-data/
+postgres-data/
+
+# Node (browser-client, added in Phase 5)
+node_modules/
+dist/
+build/

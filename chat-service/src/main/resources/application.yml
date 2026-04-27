@@ -1,0 +1,12 @@
+spring:
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASS:guest}
+    # Publisher confirms — required for at-least-once on chat.history
+    publisher-confirm-type: correlated
+    publisher-returns: true
+
+server:
+  port: 8080
